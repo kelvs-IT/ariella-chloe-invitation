@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 34" fill="none" role="img" aria-label="Ornamental filigree scroll divider">
+  <path d="M16 17H112" stroke="#CCA0A8" stroke-width="1.15" stroke-linecap="round" />
+  <path d="M168 17H264" stroke="#CCA0A8" stroke-width="1.15" stroke-linecap="round" />
+  <!-- Left & right delicate scrolls -->
+  <path d="M112 17C119 10 128 10 132 15C135 19 131 24 126 22C123 21 123 17 126 16" stroke="#B67E88" stroke-width="1.25" stroke-linecap="round" />
+  <path d="M168 17C161 10 152 10 148 15C145 19 149 24 154 22C157 21 157 17 154 16" stroke="#B67E88" stroke-width="1.25" stroke-linecap="round" />
+  <!-- Tiny center diamond / floret -->
+  <path d="M140 10L145 17L140 24L135 17Z" fill="#F6D7DC" stroke="#B67E88" stroke-width="1.2" stroke-linejoin="round" />
+  <circle cx="14" cy="17" r="1.6" fill="#CCA0A8" />
+  <circle cx="266" cy="17" r="1.6" fill="#CCA0A8" />
+</svg>

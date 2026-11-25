@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110" fill="none" role="img" aria-label="Rose wax seal with embossed bow emblem">
+  <defs>
+    <radialGradient id="waxRim" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#DF8C92" />
+      <stop offset="48%" stop-color="#C05F66" />
+      <stop offset="100%" stop-color="#933C44" />
+    </radialGradient>
+    <radialGradient id="waxDish" cx="42%" cy="36%" r="62%">
+      <stop offset="0%" stop-color="#CE7279" />
+      <stop offset="65%" stop-color="#B15058" />
+      <stop offset="100%" stop-color="#8B373E" />
+    </radialGradient>
+    <filter id="sealShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#6B2B32" flood-opacity="0.34" />
+    </filter>
+  </defs>
+
+  <g filter="url(#sealShadow)">
+    <!-- Organic sculpted wax silhouette -->
+    <path d="M55 8C64 8 71 11 78 14C86 17 93 23 97 31C101 38 103 47 101 55C102 64 98 72 94 79C90 87 83 93 74 97C67 100 59 102 51 101C42 102 34 99 27 94C19 89 14 82 10 74C7 66 6 58 8 49C7 40 11 32 16 25C21 18 28 13 37 10C43 8 49 8 55 8Z" fill="url(#waxRim)" stroke="#8F3A41" stroke-width="1.2" />
+    <!-- Gloss rim highlight -->
+    <path d="M24 26C33 17 44 13 56 13" stroke="#F4B7BC" stroke-width="2" stroke-opacity="0.48" stroke-linecap="round" />
+
+    <!-- Recessed stamped center -->
+    <circle cx="55" cy="55" r="33" fill="url(#waxDish)" stroke="#88333A" stroke-width="1.5" />
+    <circle cx="55" cy="55" r="30.5" stroke="#E5989E" stroke-width="1" stroke-opacity="0.55" />
+
+    <!-- Embossed mini bow emblem -->
+    <path d="M53 53C45 42 33 41 30 47C27 53 37 59 53 55Z" fill="#D57D84" stroke="#852E35" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M57 53C65 42 77 41 80 47C83 53 73 59 57 55Z" fill="#D57D84" stroke="#852E35" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M51 58L43 72M59 58L67 72" stroke="#852E35" stroke-width="2" stroke-linecap="round" />
+    <path d="M52 58L45 71M58 58L65 71" stroke="#E89FA5" stroke-width="0.9" stroke-opacity="0.65" stroke-linecap="round" />
+    <circle cx="55" cy="54" r="4" fill="#D57D84" stroke="#852E35" stroke-width="1.5" />
+  </g>
+</svg>

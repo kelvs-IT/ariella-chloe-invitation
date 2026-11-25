@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" fill="none" role="img" aria-label="Glossy blush satin ribbon bow">
+  <defs>
+    <linearGradient id="satinLeft" x1="15" y1="20" x2="115" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6CFD6" />
+      <stop offset="32%" stop-color="#FFF2F4" />
+      <stop offset="68%" stop-color="#EEBDC6" />
+      <stop offset="100%" stop-color="#CC8693" />
+    </linearGradient>
+    <linearGradient id="satinRight" x1="225" y1="20" x2="125" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6CFD6" />
+      <stop offset="32%" stop-color="#FFF2F4" />
+      <stop offset="68%" stop-color="#EEBDC6" />
+      <stop offset="100%" stop-color="#CC8693" />
+    </linearGradient>
+    <linearGradient id="satinInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C37B89" />
+      <stop offset="100%" stop-color="#E7B3BD" />
+    </linearGradient>
+    <linearGradient id="tailLeft" x1="115" y1="62" x2="55" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D48E9B" />
+      <stop offset="40%" stop-color="#F8D8DE" />
+      <stop offset="72%" stop-color="#FFF0F3" />
+      <stop offset="100%" stop-color="#E3AEB8" />
+    </linearGradient>
+    <linearGradient id="tailRight" x1="125" y1="62" x2="185" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D48E9B" />
+      <stop offset="40%" stop-color="#F8D8DE" />
+      <stop offset="72%" stop-color="#FFF0F3" />
+      <stop offset="100%" stop-color="#E3AEB8" />
+    </linearGradient>
+    <radialGradient id="knotGrad" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF4F6" />
+      <stop offset="52%" stop-color="#F1C2CB" />
+      <stop offset="100%" stop-color="#C87E8B" />
+    </radialGradient>
+    <filter id="softDrop" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#8A4E5A" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <g filter="url(#softDrop)">
+    <!-- Flowing tails -->
+    <path d="M112 66C95 90 74 114 48 135L69 127L83 142C96 116 108 92 117 68Z" fill="url(#tailLeft)" stroke="#C6828F" stroke-width="1" stroke-linejoin="round" />
+    <path d="M128 66C145 90 166 114 192 135L171 127L157 142C144 116 132 92 123 68Z" fill="url(#tailRight)" stroke="#C6828F" stroke-width="1" stroke-linejoin="round" />
+
+    <!-- Tail sheen highlights -->
+    <path d="M107 74C93 95 79 114 63 128" stroke="#FFF8FA" stroke-width="2" stroke-opacity="0.55" stroke-linecap="round" />
+    <path d="M133 74C147 95 161 114 177 128" stroke="#FFF8FA" stroke-width="2" stroke-opacity="0.55" stroke-linecap="round" />
+
+    <!-- Left outer loop -->
+    <path d="M114 55C92 22 44 8 24 25C10 38 14 70 38 80C66 91 96 72 114 60Z" fill="url(#satinLeft)" stroke="#C5828E" stroke-width="1.2" stroke-linejoin="round" />
+    <!-- Left inner fold shadow -->
+    <path d="M109 56C90 36 56 32 45 43C38 51 44 63 63 65C80 67 96 62 109 56Z" fill="url(#satinInner)" opacity="0.55" />
+    <path d="M106 54C88 30 48 20 32 31" stroke="#FFF9FA" stroke-width="2.2" stroke-opacity="0.65" stroke-linecap="round" />
+
+    <!-- Right outer loop -->
+    <path d="M126 55C148 22 196 8 216 25C230 38 226 70 202 80C174 91 144 72 126 60Z" fill="url(#satinRight)" stroke="#C5828E" stroke-width="1.2" stroke-linejoin="round" />
+    <!-- Right inner fold shadow -->
+    <path d="M131 56C150 36 184 32 195 43C202 51 196 63 177 65C160 67 144 62 131 56Z" fill="url(#satinInner)" opacity="0.55" />
+    <path d="M134 54C152 30 192 20 208 31" stroke="#FFF9FA" stroke-width="2.2" stroke-opacity="0.65" stroke-linecap="round" />
+
+    <!-- Center silk knot -->
+    <rect x="106" y="42" width="28" height="28" rx="11" fill="url(#knotGrad)" stroke="#C27B88" stroke-width="1.2" />
+    <path d="M112 49C117 47 123 47 128 49" stroke="#FFF8FA" stroke-width="2" stroke-opacity="0.7" stroke-linecap="round" />
+  </g>
+</svg>
