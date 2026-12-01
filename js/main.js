@@ -13,7 +13,7 @@
   const envelopeTrigger = document.getElementById("envelope-trigger");
   const envelopeHint = document.getElementById("envelope-hint");
   const backToLandingBtn = document.getElementById("back-to-landing-btn");
-  const eventTitleHeading = document.getElementById("event-title-heading");
+  const invitationCard = document.getElementById("invitation-card");
   const replayBtn = document.getElementById("replay-btn");
 
   if (
@@ -24,7 +24,7 @@
     !envelopeTrigger ||
     !envelopeHint ||
     !backToLandingBtn ||
-    !eventTitleHeading ||
+    !invitationCard ||
     !replayBtn
   ) {
     return;
@@ -131,7 +131,7 @@
       envelopeTrigger.classList.add("is-opened");
       currentState = "card";
       document.body.className = "state-card";
-      transitionViews(envelopeSection, cardSection, eventTitleHeading);
+      transitionViews(envelopeSection, cardSection, invitationCard);
     }, revealDelay);
   }
 

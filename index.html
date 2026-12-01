@@ -6,7 +6,28 @@
   <title>You're Invited — Ariella Chloe's Christening &amp; 1st Birthday</title>
   <meta
     name="description"
-    content="You are warmly invited to Ariella Chloe's Christening & 1st Birthday on December 20, 2026."
+    content="You are warmly invited to Ariella Chloe's Christening & 1st Birthday on December 20, 2026 at 11:30 AM."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kelvs-it.github.io/ariella-chloe-invitation/" />
+  <meta property="og:title" content="You're Invited — Ariella Chloe's Christening &amp; 1st Birthday" />
+  <meta
+    property="og:description"
+    content="Join us on Sunday, December 20, 2026 at 11:30 AM for Ariella Chloe's Christening &amp; 1st Birthday celebration."
+  />
+  <meta
+    property="og:image"
+    content="https://kelvs-it.github.io/ariella-chloe-invitation/assets/images/share-preview.jpg"
+  />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="You're Invited — Ariella Chloe's Christening &amp; 1st Birthday" />
+  <meta
+    name="twitter:description"
+    content="Join us on Sunday, December 20, 2026 at 11:30 AM for Ariella Chloe's Christening &amp; 1st Birthday celebration."
+  />
+  <meta
+    name="twitter:image"
+    content="https://kelvs-it.github.io/ariella-chloe-invitation/assets/images/share-preview.jpg"
   />
 
   <!-- Calligraphic script + luxury serif & clean sans-serif typography -->
@@ -19,6 +40,14 @@
 
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/layout.css" />
+  <link rel="preload" as="image" href="assets/images/christening-tarpaulin.png" />
+  <link rel="preload" as="image" href="assets/images/birthday-tarpaulin.png" />
+  <link rel="preload" as="image" href="assets/images/baptism-tarpaulin.png" />
+  <link rel="preload" as="image" href="assets/images/godparents-tarpaulin.png" />
+  <link rel="preload" as="image" href="assets/images/events-tarpaulin.png" />
+  <link rel="preload" as="image" href="assets/images/portrait-tarpaulin.png" />
+  <link rel="preload" as="image" href="assets/images/gift-guide-tarpaulin.png" />
+  <link rel="preload" as="image" href="assets/images/closing-tarpaulin.png" />
 </head>
 <body class="state-landing">
   <!-- Floating rose petals & soft atmospheric sparkles (decorative only) -->
@@ -139,8 +168,11 @@
             <div class="peek-inner">
               <img src="assets/images/filigree-corner.svg" alt="" class="filigree filigree--xs-tl" />
               <img src="assets/images/filigree-corner.svg" alt="" class="filigree filigree--xs-tr" />
-              <span class="peek-script">You're Invited!</span>
-              <span class="peek-subtitle">Ariella Chloe's Christening &amp; 1st Birthday</span>
+              <img
+                src="assets/images/christening-tarpaulin.png"
+                alt=""
+                class="peek-tarpaulin"
+              />
             </div>
           </div>
 
@@ -189,12 +221,12 @@
     <section
       id="card-section"
       class="view view--card"
-      aria-labelledby="event-title-heading"
+      aria-label="Christening invitation card"
       aria-hidden="true"
       hidden
     >
       <div class="card-stage">
-        <article class="card">
+        <article id="invitation-card" class="card" tabindex="-1">
           <!-- Top overlapping glossy satin bow -->
           <img
             src="assets/images/bow.svg"
@@ -210,132 +242,83 @@
           <img src="assets/images/filigree-corner.svg" alt="" class="filigree filigree--card-bl" aria-hidden="true" />
           <img src="assets/images/filigree-corner.svg" alt="" class="filigree filigree--card-br" aria-hidden="true" />
 
-          <header class="card__header">
-            <p class="script-title script-title--card">You're Invited!</p>
-            <h2 id="event-title-heading" class="event-title" tabindex="-1">
-              <span class="event-title__name">Ariella Chloe's</span>
-              <span class="event-title__occasion">Christening &amp; 1st Birthday</span>
-            </h2>
-          </header>
-
-          <section class="card__message" aria-label="Invitation message">
-            <p class="message">
-              Join us in celebrating this special milestone.<br />
-              Your presence will make her day even more meaningful.
-            </p>
-          </section>
-
-          <!-- Delicate mini bow divider -->
-          <svg class="mini-line-bow mini-line-bow--card" viewBox="0 0 90 52" fill="none" aria-hidden="true">
-            <path
-              d="M43 24C34 11 16 7 10 14C5 20 9 32 22 33C31 34 38 29 43 25Z"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
+          <!-- Uploaded Christening, 1st Birthday, Baptism, Godparents, Event Details, Portrait, Gift Guide & Closing Tarpaulin Images (Full Uncropped Fit) -->
+          <div class="card__media">
+            <img
+              src="assets/images/christening-tarpaulin.png"
+              alt="Welcome to the Christian World Ariella Chloe — 11:30 AM, Sunday, December 20, 2026 at Felix Ville Sto. Niño Bilibiran, Binangonan, Rizal"
+              class="card__tarpaulin"
+              width="1536"
+              height="683"
             />
-            <path
-              d="M47 24C56 11 74 7 80 14C85 20 81 32 68 33C59 34 52 29 47 25Z"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linejoin="round"
+            <img
+              src="assets/images/birthday-tarpaulin.png"
+              alt="Ariella Chloe Turns One — baby Ariella Chloe in a pink ruffle outfit with teddy bear"
+              class="card__tarpaulin"
+              width="1024"
+              height="440"
             />
-            <path
-              d="M42 27L31 46M48 27L59 46"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
+            <img
+              src="assets/images/baptism-tarpaulin.png"
+              alt="Ariella Chloe Baptism — baby Ariella Chloe in a pink gingham outfit with pink baptismal cross"
+              class="card__tarpaulin"
+              width="1024"
+              height="440"
             />
-            <circle cx="45" cy="25" r="3.5" fill="#F8D9DF" stroke="currentColor" stroke-width="1.6" />
-          </svg>
-
-          <section class="details" aria-label="Event details">
-            <dl class="details-list">
-              <div class="details-row">
-                <dt class="details-label">
-                  <svg class="detail-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <rect x="3" y="5" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="1.6" />
-                    <path d="M3 10H21M8 3V6.5M16 3V6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                  </svg>
-                  <span>Date:</span>
-                </dt>
-                <dd class="details-value">December 20, 2026</dd>
-              </div>
-
-              <div class="details-row">
-                <dt class="details-label">
-                  <svg class="detail-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6" />
-                    <path d="M12 7.5V12.5L15.2 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                  <span>Time:</span>
-                </dt>
-                <dd class="details-value">10:00 AM – 5:00 PM</dd>
-              </div>
-
-              <div class="details-row">
-                <dt class="details-label">
-                  <svg class="detail-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M12 3V7M10 5H14M6 21V12L12 7.5L18 12V21H6Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-                    <path d="M10.5 21V16.5C10.5 15.7 11.2 15 12 15C12.8 15 13.5 15.7 13.5 16.5V21" stroke="currentColor" stroke-width="1.6" />
-                  </svg>
-                  <span>Church:</span>
-                </dt>
-                <dd class="details-value details-value--location">
-                  <span class="location-text">Parish Church, Brgy. 1940 Manila E Rd, Tayuman, Binangonan, 1940 Rizal</span>
-                  <a
-                    class="btn-map"
-                    href="https://www.google.com/maps/search/?api=1&query=Parish%20Church%2C%20Brgy.%201940%20Manila%20E%20Rd%2C%20Tayuman%2C%20Binangonan%2C%201940%20Rizal"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="View Church location on Google Maps"
-                  >
-                    <svg class="btn-map__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                      <path d="M12 21C12 21 18.5 15.2 18.5 10C18.5 6.4 15.6 3.5 12 3.5C8.4 3.5 5.5 6.4 5.5 10C5.5 15.2 12 21 12 21Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
-                      <circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.6" />
-                    </svg>
-                    <span>View Map</span>
-                  </a>
-                </dd>
-              </div>
-
-              <div class="details-row">
-                <dt class="details-label">
-                  <svg class="detail-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M12 21C12 21 18.5 15.2 18.5 10C18.5 6.4 15.6 3.5 12 3.5C8.4 3.5 5.5 6.4 5.5 10C5.5 15.2 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                    <circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.5" />
-                  </svg>
-                  <span>Venue:</span>
-                </dt>
-                <dd class="details-value details-value--location">
-                  <span class="location-text">Lot 2 Blk. 3 Felixville, Sto. Nino St, Binangonan, Rizal</span>
-                  <a
-                    class="btn-map"
-                    href="https://www.google.com/maps/search/?api=1&query=Lot%202%20Blk.%203%20Felixville%2C%20Sto.%20Nino%20St%2C%20Binangonan%2C%20Rizal"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="View Reception Venue location on Google Maps"
-                  >
-                    <svg class="btn-map__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                      <path d="M12 21C12 21 18.5 15.2 18.5 10C18.5 6.4 15.6 3.5 12 3.5C8.4 3.5 5.5 6.4 5.5 10C5.5 15.2 12 21 12 21Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
-                      <circle cx="12" cy="10" r="2.2" stroke="currentColor" stroke-width="1.6" />
-                    </svg>
-                    <span>View Map</span>
-                  </a>
-                </dd>
-              </div>
-            </dl>
-          </section>
-
-          <section class="additional-details" aria-label="Additional event details">
-            <h3 class="additional-details__heading">Event Details</h3>
-            <p class="additional-details__text">
-              [Add additional event details here — e.g., Dress Code, Godparents, or RSVP]
-            </p>
-          </section>
-
-          <footer class="card__signoff">
-            <p class="script-closing">We can't wait to see you! ♡</p>
-          </footer>
+            <img
+              src="assets/images/godparents-tarpaulin.png"
+              alt="Ariella Chloe's Ninong and Ninang godparents list"
+              class="card__tarpaulin"
+              width="1024"
+              height="440"
+            />
+            <div class="card__tarpaulin-wrap">
+              <img
+                src="assets/images/events-tarpaulin.png"
+                alt="Event Details — Church: Parish Church, Brgy. 1940 Manila E Rd, Tayuman, Binangonan, 1940 Rizal; All ninong and ninang is encouraged to arrive at the church before 11:30 AM; Venue: Felix ville Sto.niño Bilibiran, Binangonan, Rizal"
+                class="card__tarpaulin"
+                width="1024"
+                height="440"
+              />
+              <a
+                href="https://www.google.com/maps/place/Diocesan+Shrine+and+Parish+of+the+Sacred+Heart+-+Tayuman,+Binangonan,+Rizal+(Diocese+of+Antipolo)/@14.5118942,121.1617243,17z/data=!3m1!4b1!4m6!3m5!1s0x3397c6b1e3e5338d:0x4e4522a37cfe304f!8m2!3d14.511889!4d121.1642992!16s%2Fg%2F1tv3l68k?entry=ttu&amp;g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="tarpaulin-hotspot tarpaulin-hotspot--church-map"
+                aria-label="View Church map in Google Maps — Diocesan Shrine and Parish of the Sacred Heart, Tayuman, Binangonan, Rizal"
+                title="View Church Map"
+              ></a>
+              <a
+                href="https://maps.app.goo.gl/DKV3spNEco83a31w7"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="tarpaulin-hotspot tarpaulin-hotspot--venue-map"
+                aria-label="View Venue map in Google Maps — Felix Ville Sto. Niño, Bilibiran, Binangonan, Rizal"
+                title="View Venue Map"
+              ></a>
+            </div>
+            <img
+              src="assets/images/portrait-tarpaulin.png"
+              alt="Baby Ariella Chloe in a red-and-white gingham dress with pearl-heart frame and blush watercolor bows"
+              class="card__tarpaulin"
+              width="1024"
+              height="440"
+            />
+            <img
+              src="assets/images/gift-guide-tarpaulin.png"
+              alt="Gift Guide — Your prayers and presence are the greatest gifts you could give us. Suggestions: Educational Toys, Cethapil Products, Clothes, Monetary Gift."
+              class="card__tarpaulin"
+              width="1024"
+              height="440"
+            />
+            <img
+              src="assets/images/closing-tarpaulin.png"
+              alt="See you in my special day! — baby Ariella Chloe in a bow-trimmed frame"
+              class="card__tarpaulin"
+              width="1024"
+              height="440"
+            />
+          </div>
         </article>
 
         <div class="card-actions">

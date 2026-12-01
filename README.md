@@ -22,6 +22,15 @@ invitation_AC/
 │   └── images/
 │       ├── bg-desktop.jpg            # Widescreen 16:9 blush rose & top satin ribbon backdrop
 │       ├── bg-mobile.jpg             # Portrait 9:16 blush rose & top satin ribbon backdrop
+│       ├── christening-tarpaulin.png # Ariella Chloe christening tarpaulin invitation (11:30 AM)
+│       ├── birthday-tarpaulin.png    # Ariella Chloe Turns One 1st birthday tarpaulin banner
+│       ├── baptism-tarpaulin.png     # Ariella Chloe Baptism tarpaulin banner with pink cross
+│       ├── godparents-tarpaulin.png  # Ariella Chloe Ninong and Ninang godparents banner
+│       ├── events-tarpaulin.png      # Event details, Church, arrival notice & Venue banner
+│       ├── portrait-tarpaulin.png    # Ariella Chloe pearl-heart framed portrait & pink bows
+│       ├── gift-guide-tarpaulin.png  # Gift guide banner with suggestions and icons
+│       ├── closing-tarpaulin.png     # Final "See you in my special day!" baby frame banner
+│       ├── share-preview.jpg         # Open Graph social link preview card (1200x630)
 │       ├── bow.svg                   # Glossy 3D blush satin ribbon bow
 │       ├── seal.svg                  # Embossed rose wax seal with bow emblem
 │       ├── filigree-corner.svg       # Scrollwork corner ornament
@@ -34,11 +43,14 @@ invitation_AC/
 ## Included Event Details
 
 - **Celebrant & Occasion:** Ariella Chloe's Christening & 1st Birthday
-- **Date:** December 20, 2026
-- **Time:** 10:00 AM – 5:00 PM
-- **Church:** Parish Church, Brgy. 1940 Manila E Rd, Tayuman, Binangonan, 1940 Rizal (includes **View Map** link)
-- **Venue:** Lot 2 Blk. 3 Felixville, Sto. Nino St, Binangonan, Rizal (includes **View Map** link)
-- **Event Details Slot:** Replace `[Add additional event details here — e.g., Dress Code, Godparents, or RSVP]` inside `index.html` (`.additional-details__text`) whenever you're ready to add extra details.
+- **Date:** Sunday, December 20, 2026
+- **Time:** 11:30 AM
+- **Church:** Parish Church, Brgy. 1940 Manila E Rd, Tayuman, Binangonan, 1940 Rizal (clickable **View Map** hotspot)
+- **Venue:** Felix Ville Sto. Niño, Bilibiran, Binangonan, Rizal (clickable **View Map** hotspot)
+
+## Live Website
+
+Published via GitHub Pages: <https://kelvs-it.github.io/ariella-chloe-invitation/>
 
 ## Running Locally
 
