@@ -50,7 +50,8 @@ invitation_AC/
 
 ## Live Website
 
-Published via GitHub Pages: <https://kelvs-it.github.io/ariella-chloe-invitation/>
+- **Primary Share Link (Cloudflare Pages):** <https://ariella-chloe-invitation.pages.dev/>
+- **GitHub Pages Mirror:** <https://kelvs-it.github.io/ariella-chloe-invitation/>
 
 ## Running Locally
 
